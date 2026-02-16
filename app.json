@@ -17,6 +17,7 @@
       "expo-router",
       "expo-web-browser"
     ],
-    "name": "Pawsitive Start"
+    "name": "Pawsitive Start",
+    "owner": "testuser"
   }
 }
